@@ -1,2 +1,5 @@
 # mirage-pipe
-Lightweight DuckDB utilities and helpers (mirage-pipe)
+
+Lightweight `DuckDB` utilities maintained by @putriardiansyah37.
+
+- Focus: Observability first: logs that answer the question.
